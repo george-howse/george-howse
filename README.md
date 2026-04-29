@@ -7,13 +7,13 @@ USMC veteran. Self-taught builder. Based in Texas, fully remote.
 
 ## What I'm working on
 
-Building production AI automation — Claude API, Make.com orchestration, custom Node.js integrations. Three weeks deep, shipping fast.
+Building production AI automation — Claude API, Make.com orchestration, custom Node.js integrations.
 
 ## Selected builds
 
-- **[Part Time Gardening](https://parttimegardening.com)** — AI-generated permaculture planting plans. Full pipeline: Jotform intake → Make.com → Claude Batch API (110K-character system prompt) → Gmail delivery. Currently paused.
+- **[Production AI Content Pipeline](https://github.com/george-howse/ptg-langgraph)** — Personalized planting plans live at [plan.parttimegardening.com](https://plan.parttimegardening.com). LangGraph state machine + FastAPI + Cloudflare-defended public surface, with Gmail delivery and pre-launch security audit. Public MIT repo. (Part Time Gardening, the brand surface.)
 - **AI Job Search Pipeline** — Daily automation I run on myself. Gmail API + Claude fit scoring + canonical-source resume generation with drift detection. Private repo.
-- **Silas — Multi-machine Agent Infrastructure** — Persistent Claude Code setup coordinated across work and home via Google Drive sync. Agent infrastructure, not a chatbot.
+- **Silas — Multi-machine Agent Infrastructure** — Persistent Claude Code setup coordinated across machines via Syncthing-backed continuous sync. Agent infrastructure, not a chatbot.
 
 More detail with links at **[george-howse.vercel.app](https://george-howse.vercel.app)**.
 
